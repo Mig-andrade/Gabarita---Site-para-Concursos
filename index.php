@@ -15,7 +15,7 @@
     <title>Gabarita</title>
 </head>
 
-<body id = "body-landing-page">
+<body id="body-landing-page">
 
     <header>
         <div class="navbar">
@@ -36,7 +36,7 @@
 
     <main>
 
-        <section class="title-section" id = "title">
+        <section class="title-section" id="title">
             <div class="title-div">
                 <h1 class="title">Sua Aprovação em Concursos Públicos Começa Aqui!</h1>
                 <p class="title-text">Prepare-se com uma plataforma de estudos gamificada e dinâmica. Milhares de
@@ -44,11 +44,28 @@
                 <a href="cadastro.php" class="btn-primario">Começar agora</a>
             </div>
             <div class="title-card">
-                <img src="img/title-card.png" id="title-img">
+                <div class="lp-quiz-card" id="lpQuizCard">
+                    <div class="lp-quiz-header">
+                        <span class="lp-quiz-prompt">Quer testar o site? Responda:</span>
+                        <span class="lp-xp-badge" id="lpXpBadge">⭐ +150 XP</span>
+                    </div>
+                    <p class="lp-quiz-enunciado" id="lpEnunciado"></p>
+                    <div class="lp-quiz-alternatives" id="lpAlternativas"></div>
+                    <div class="lp-quiz-feedback" id="lpFeedback" style="display: none;"></div>
+                    <div class="lp-quiz-footer">
+                        <button type="button" class="lp-btn-next" id="lpBtnNext">
+                            ↻ Próxima questão
+                        </button>
+                        <button type="button" class="lp-btn-responder" id="lpBtnResponder">
+                            Responder Questão
+                        </button>
+                    </div>
+                </div>
             </div>
+
         </section>
 
-        <section class="resources-section" id = "resources">
+        <section class="resources-section" id="resources">
             <div class="resources-div">
                 <h1 class="resources-title">Por que estudar com o Gabarita?</h1>
                 <p class="resources-text">Uma experiência de estudo projetada de ponta a ponta para maximizar suas
@@ -75,7 +92,7 @@
                 </div>
             </div>
         </section>
-        <section class="depoimentos-section" id = "depoimentos">
+        <section class="depoimentos-section" id="depoimentos">
             <div class="depoimentos-div">
                 <h1 class="depoimentos-title">Aprovados pelo Gabarita</h1>
                 <div class="depoimentos-cards">
@@ -129,7 +146,7 @@
         </div>
 
     </footer>
-    <script src = "script.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
